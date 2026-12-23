@@ -1,0 +1,480 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Jayant Rao",
+    "label": "Lead Data Scientist, consumer credit risk",
+    "image": "https://jayantrao.com/jayant.jpg",
+    "email": "jayant.rao@hotmail.com",
+    "url": "https://jayantrao.com",
+    "summary": "I build and run consumer credit models end to end: modeling datasets, bureau features, validation, deployment and monitoring. Since 2026 I have also been building supervised AI-agent workflows for risk analytics, with playbooks, validation gates and human review. PhD in Economics (Claremont Graduate University) and MBA in Finance.",
+    "location": {
+      "city": "Bengaluru",
+      "countryCode": "IN",
+      "region": "Karnataka"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "jayantrao88",
+        "url": "https://www.linkedin.com/in/jayantrao88"
+      },
+      {
+        "network": "GitHub",
+        "username": "jayantrao88",
+        "url": "https://github.com/jayantrao88"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Reach Financial, LLC (formerly Liberty Lending)",
+      "location": "New York, NY (remote from Bengaluru since 2026)",
+      "position": "Lead Data Scientist",
+      "startDate": "2021-03",
+      "summary": "Full-stack ownership of consumer credit models: scoping, modeling datasets, features, build and validation, containerized deployment with product engineering, and monitoring.",
+      "roles": [
+        {
+          "title": "Lead Data Scientist",
+          "startDate": "2024-12"
+        },
+        {
+          "title": "Senior Data Scientist",
+          "startDate": "2022-08",
+          "endDate": "2024-12"
+        },
+        {
+          "title": "Data Scientist",
+          "startDate": "2021-03",
+          "endDate": "2022-08"
+        }
+      ],
+      "stages": [
+        {
+          "period": "2026",
+          "title": "Agentic AI and decision intelligence",
+          "highlights": [
+            "Built a supervised agentic analytics operating model (playbooks, validation gates, human-in-the-loop) that accelerated deep monitoring and modeling-dataset delivery without ceding credit decisions to unconstrained automation.",
+            "Established a shared semantic layer for bureau and warehouse data (grains, joins and field meanings) so analysts and AI agents use consistent definitions in underwriting workflows.",
+            "Enabled AI coding agents on the same cloud analytics workstations (JupyterHub) as warehouse access, unifying notebooks, data and agent workflows in one environment."
+          ]
+        },
+        {
+          "period": "2024 to 2026",
+          "title": "Decision impact and model ownership",
+          "highlights": [
+            "Led diagnosis of a multi-month approval-rate decline; decomposed portfolio mix versus within-segment score drift; rescored hundreds of thousands of production applications to isolate bureau and payment feature families as the primary drivers.",
+            "Authored executive and line-of-business cases for challenger go-live, quantifying incremental contribution and stability benefits and recommending feature governance over cutoff-only remediation.",
+            "Built an enrollment-vintage modeling pipeline (multi-year, 1M+ accounts, bureau-linked targets) with rerunnable orchestration, reducing dataset delivery from weeks to days.",
+            "Designed stability ablation studies demonstrating about a 50% reduction in month-over-month approval volatility through improved governance of bureau and creditor attributes.",
+            "Partnered with operations to connect business-process changes to model score pressure; translated policy mechanics into upstream feature specifications.",
+            "Automated credit-model monitoring packs and shipped a hosted PSI and performance dashboard for the monthly operating rhythm and leadership review.",
+            "Delivered parity-validated monthly modeling snapshots with production benchmark checks for champion and candidate comparisons.",
+            "Partnered with compliance on feature naming, adverse-action style outputs and model-documentation handoffs for production underwriting models."
+          ]
+        },
+        {
+          "period": "2021 to 2024",
+          "title": "Feature engineering, modeling and MLOps",
+          "highlights": [
+            "Evaluated hosting platforms and deployed gradient-boosted scoring on AWS SageMaker (custom container path), saving about $73K annually; created multi-model endpoints for cost and flexibility.",
+            "Developed Dockerized scoring images with preprocessing pipelines and handed off with product engineering for production underwriting and related decision flows.",
+            "Implemented LightGBM models outperforming prior approaches (AUC about 0.72 to about 0.83); used AutoML (PyCaret, DataRobot) to benchmark algorithms.",
+            "Implemented Shapley values for LightGBM and authored a white paper for external model validation, aligning production interpretability with regulatory expectations.",
+            "Built a Python feature-creation package that cut process time from about 2 days to about 4 hours; documented unified target and bureau trade-file construction for consistent underwriting labels across refreshes.",
+            "Selected features from pools of about 4,700 using Boruta with parallel processing; evaluated bureau and alternative datasets, integrating them where additive and recommending against adoption when lift was not material.",
+            "Built and iterated gradient-boosted direct-response models for multi-product campaigns, including hyperparameter research (Optuna) to reduce overfitting.",
+            "Overhauled data science hiring with a standardized take-home; mentored a new data scientist."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pomona College",
+      "position": "Research Assistant (Data Scientist)",
+      "location": "Claremont, CA",
+      "startDate": "2016-02",
+      "endDate": "2020-12",
+      "period": "Feb 2016 to Dec 2020",
+      "summary": "Part-time (20 hours a week) with Prof. Pierangelo De Pace, Professor of Economics.",
+      "highlights": [
+        "Extracted, cleaned and manipulated datasets and built statistical models.",
+        "Used Python to manipulate large datasets and draw insights from them.",
+        "Applied supervised and unsupervised machine learning algorithms, including choosing algorithms and tuning hyperparameters.",
+        "Co-author with Prof. De Pace on the published paper and two working papers listed under Research."
+      ]
+    },
+    {
+      "name": "Loyola Marymount University",
+      "position": "Adjunct Faculty",
+      "location": "Los Angeles, CA",
+      "startDate": "2019-08",
+      "endDate": "2020-12",
+      "period": "Aug 2019 to Fall 2020",
+      "highlights": [
+        "ECON 2300 Introductory Statistics (undergraduate): Fall 2019, Spring 2020, Fall 2020"
+      ]
+    },
+    {
+      "name": "Claremont Graduate University",
+      "position": "Teaching Assistant",
+      "location": "Claremont, CA",
+      "startDate": "2019-09",
+      "endDate": "2020-12",
+      "period": "Sep 2019 to Fall 2020",
+      "highlights": [
+        "ECON 381 Probability and Statistics for Economists (graduate): Fall 2019, Fall 2020",
+        "ECON 384 Time Series for Economists (graduate): Spring 2020"
+      ]
+    },
+    {
+      "name": "Pomona College",
+      "position": "Teaching Assistant",
+      "location": "Claremont, CA",
+      "startDate": "2020-08",
+      "endDate": "2020-12",
+      "period": "Fall 2020",
+      "highlights": [
+        "ECON 167 Econometrics (undergraduate): Fall 2020"
+      ]
+    },
+    {
+      "name": "California State University Channel Islands",
+      "position": "Adjunct Faculty",
+      "location": "Camarillo, CA",
+      "startDate": "2017-07",
+      "endDate": "2018-05",
+      "period": "Jul 2017 to May 2018",
+      "highlights": [
+        "FIN 300 Business Finance (undergraduate): Fall 2017, Spring 2018",
+        "ECON 310 Intermediate Microeconomics (undergraduate): Fall 2017",
+        "ECON 470 The World Economy (undergraduate): Fall 2017",
+        "ECON 110 Principles of Microeconomics (undergraduate): Spring 2018"
+      ]
+    },
+    {
+      "name": "Johns Hopkins University Center for Talented Youth",
+      "position": "Instructor",
+      "location": "Carlisle, PA",
+      "startDate": "2016-06",
+      "endDate": "2017-08",
+      "period": "Summers 2016 and 2017",
+      "highlights": [
+        "Macroeconomics and Global Economy (high school summer program): Summer 2016, Summer 2017"
+      ]
+    },
+    {
+      "name": "California State Polytechnic University, Pomona",
+      "position": "Adjunct Faculty",
+      "location": "Pomona, CA",
+      "startDate": "2016-03",
+      "endDate": "2016-06",
+      "period": "Mar 2016 to Jun 2016",
+      "highlights": [
+        "FRL 301 Managerial Finance II (undergraduate): Spring 2016"
+      ]
+    },
+    {
+      "name": "D. E. Shaw & Co.",
+      "location": "Hyderabad, India",
+      "position": "Analyst",
+      "startDate": "2013-02",
+      "endDate": "2015-07",
+      "highlights": [
+        "Optimized data collection with SQL and dashboards; led counterparty feed remodeling that saved about 1 FTE in daily reconciliations."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Claremont Graduate University",
+      "area": "Economics (econometrics, financial economics)",
+      "studyType": "PhD",
+      "endDate": "2020-12"
+    },
+    {
+      "institution": "Claremont Graduate University",
+      "area": "Economics",
+      "studyType": "MA",
+      "endDate": "2017"
+    },
+    {
+      "institution": "N.L. Dalmia Institute of Management Studies & Research, Mumbai",
+      "area": "Finance",
+      "studyType": "MBA (PGDBM)",
+      "endDate": "2013-05"
+    },
+    {
+      "institution": "University of Mumbai",
+      "area": "",
+      "studyType": "Bachelor of Commerce",
+      "endDate": "2008"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Chartered Financial Analyst (ICFAI, India)",
+      "issuer": "ICFAI",
+      "date": "2012"
+    },
+    {
+      "name": "Accounting Technician (ICAI, India)",
+      "issuer": "ICAI",
+      "date": "2009"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Muriel & David Robinson Fund (tuition fellowship)",
+      "awarder": "Claremont Graduate University",
+      "date": "2015 and 2016"
+    },
+    {
+      "title": "Hayek Fund for Scholars",
+      "awarder": "Institute for Humane Studies",
+      "date": "2019 and 2020"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Co-movements and instability in cryptocurrency markets",
+      "publisher": "International Review of Economics & Finance",
+      "releaseDate": "2022",
+      "coauthors": "with Pierangelo De Pace",
+      "url": "https://www.sciencedirect.com/science/article/pii/S105905602200209X",
+      "links": [
+        {
+          "label": "Published paper",
+          "url": "https://www.sciencedirect.com/science/article/pii/S105905602200209X"
+        },
+        {
+          "label": "Working paper (SSRN)",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3523993"
+        }
+      ]
+    }
+  ],
+  "research": {
+    "workingPapers": [
+      {
+        "name": "Active portfolio management with cryptocurrencies",
+        "links": [
+          {
+            "label": "Working paper",
+            "url": "https://www.dropbox.com/s/u75l29sywn0hwzt/Active%20portfolio%20management%20with%20cryptocurrencies.pdf?dl=0"
+          },
+          {
+            "label": "Interactive graphs",
+            "url": "https://jayantrao1.shinyapps.io/FivePortfolios/"
+          }
+        ]
+      },
+      {
+        "name": "Contagion and exuberance in cryptocurrency markets (work in progress)",
+        "links": [
+          {
+            "label": "Interactive graphs",
+            "url": "https://jayantrao1.shinyapps.io/TailDependence/"
+          }
+        ]
+      },
+      {
+        "name": "Tail dependencies in cryptocurrency markets",
+        "coauthors": "with Pierangelo De Pace",
+        "note": "working paper, 2020"
+      },
+      {
+        "name": "COVID-19 impact on tail dependencies between cryptocurrencies and other assets",
+        "coauthors": "with Pierangelo De Pace",
+        "note": "working paper, 2020"
+      }
+    ],
+    "talks": [
+      "Southwestern Finance Association Conference, March 2021",
+      "Virtual International Conference of the Western Economic Association International, March 2021",
+      "Loyola Marymount University, November 2020",
+      "94th Annual Conference of the Western Economic Association International, San Francisco, June 2019",
+      "Claremont Graduate University, December 2018"
+    ]
+  },
+  "tagline": "credit risk \u00b7 machine learning \u00b7 supervised AI agents",
+  "about": [
+    "Every loan comes down to a few questions: should we approve it, how much will the customer take, how will they repay, and will they pay it off early? I answer them with data, backed by modeling, and then make sure the answers keep holding up month after month.",
+    "At Reach Financial I own the credit models end to end: the data, the features, validation, deployment and the monitoring that shows when something has shifted. When approval rates slid for months, I took the model apart to show leadership why, and what to fix. Lately I've put AI agents to work inside that process, with playbooks and human review, so the analysis moves faster while credit decisions stay with people.",
+    "I came to this through economics. After starting out as an analyst at D. E. Shaw & Co. in Hyderabad, I did a PhD at Claremont Graduate University on how cryptocurrency markets move together and break apart. Alongside it I spent nearly five years as a part-time research data scientist at Pomona College, and taught statistics, econometrics and finance at five colleges in Southern California. The teaching stuck: a model only changes a decision if the people making it understand it.",
+    "Away from work: yoga, meditation, hiking, and old places with stories."
+  ],
+  "intendedUse": [
+    "Owning consumer credit models end to end: data, features, validation, deployment, monitoring",
+    "Diagnosing approval-rate and score drift, and explaining it to leadership",
+    "Bringing AI agents into regulated analytics, with playbooks and human review",
+    "Making models understandable to validators, compliance and executives",
+    "Guest lectures and industry-expert teaching in credit risk and applied machine learning"
+  ],
+  "knownGaps": [
+    "Production LLM and retrieval (RAG) systems, and LLM evaluation harnesses: not shown yet; a public project is planned."
+  ],
+  "limitations": [
+    "Won't hand credit decisions to an unsupervised agent.",
+    "Figures on this page are rounded, and marked approximate where they are."
+  ],
+  "headline": "I help lenders make better decisions with models: sharpening the ones already in use, and bringing data and modeling to the decisions that don't have one yet. Supervised AI agents help me move faster.",
+  "impact": [
+    {
+      "value": "$73K",
+      "label": "saved a year by moving model scoring to AWS SageMaker"
+    },
+    {
+      "value": "0.72 \u2192 0.83",
+      "label": "AUC, after moving underwriting models to LightGBM"
+    },
+    {
+      "value": "~50%",
+      "label": "less month-to-month swing in approval volumes"
+    },
+    {
+      "value": "Weeks \u2192 days",
+      "label": "to deliver a modeling dataset over 1M+ accounts"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2013",
+      "title": "Analyst, D. E. Shaw & Co.",
+      "text": "Data and reconciliation for trading operations"
+    },
+    {
+      "year": "2015",
+      "title": "PhD, Claremont Graduate University",
+      "text": "Econometrics and crypto-market research"
+    },
+    {
+      "year": "2016",
+      "title": "Adjunct faculty and teaching assistant",
+      "text": "Statistics, econometrics, economics and finance at five Southern California colleges and universities, and Johns Hopkins CTY"
+    },
+    {
+      "year": "2016",
+      "title": "Research assistant (data scientist), Pomona College",
+      "text": "Part-time with Prof. Pierangelo De Pace: datasets, statistical models and machine learning in Python"
+    },
+    {
+      "year": "2021",
+      "title": "Data Scientist",
+      "text": "Joined Liberty Lending, now Reach Financial"
+    },
+    {
+      "year": "2022",
+      "title": "Senior Data Scientist",
+      "text": "Feature pipelines, LightGBM, SageMaker deployment"
+    },
+    {
+      "year": "2024",
+      "title": "Lead Data Scientist",
+      "text": "Model ownership and decisions with leadership"
+    },
+    {
+      "year": "2026",
+      "title": "Supervised AI agents",
+      "text": "Agent workflows for risk analytics, with human review"
+    }
+  ],
+  "problems": [
+    {
+      "problem": "Approval rates slide for months and nobody knows why",
+      "approach": "Separated portfolio mix from score drift and traced it to specific bureau and payment features."
+    },
+    {
+      "problem": "A better model exists, but the decision system can't host it",
+      "approach": "Containerized scoring on SageMaker, handed to engineering; about $73K a year saved."
+    },
+    {
+      "problem": "Bureau features make approvals swing month to month",
+      "approach": "Stability studies and feature governance cut the swing by about half."
+    },
+    {
+      "problem": "Modeling datasets take weeks to build",
+      "approach": "Rerunnable vintage pipelines; now days."
+    },
+    {
+      "problem": "Validators and compliance need to understand the model",
+      "approach": "Shapley explanations, a validation white paper, adverse-action style outputs."
+    },
+    {
+      "problem": "Using AI agents without handing them credit decisions",
+      "approach": "Playbooks, validation gates and human review on a shared semantic layer."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": [
+        "Python (pandas, NumPy, scikit-learn, LightGBM, PyCaret, Dask)",
+        "PySpark",
+        "R",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Data and warehouse",
+      "keywords": [
+        "Snowflake",
+        "Salesforce",
+        "MySQL",
+        "Postgres",
+        "S3"
+      ]
+    },
+    {
+      "name": "MLOps and cloud",
+      "keywords": [
+        "AWS (SageMaker, EC2, EMR, Lambda, ECR)",
+        "Docker",
+        "Git"
+      ]
+    },
+    {
+      "name": "Credit risk",
+      "keywords": [
+        "Underwriting and response modeling",
+        "Bureau and tradeline feature engineering",
+        "Model validation and SHAP",
+        "Monitoring (PSI)",
+        "Supervised agentic AI",
+        "Semantic data layer"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Hindi",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Marathi",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Kannada",
+      "fluency": "Intermediate"
+    },
+    {
+      "language": "Tamil",
+      "fluency": "Intermediate"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Outside work",
+      "keywords": [
+        "Yoga",
+        "Meditation",
+        "Hiking",
+        "Places of historic significance"
+      ]
+    }
+  ]
+}
